@@ -1,0 +1,312 @@
+{
+  "project_name": "TEJ MHE - Material Handling Equipment Corporate Portal",
+  "theme": {
+    "mode": "light",
+    "rationale": "Industrial engineering and B2B heavy machinery procurement demands clinical clarity, high-contrast spec reading, and daylight operational confidence. Clean white & light technical slate grey base (#F8FAFC) accented with deep midnight navy (#0B192C) and high-visibility industrial safety yellow (#FACC15 / #EAB308) evokes Caterpillar, Toyota Material Handling, and Jungheinrich precision.",
+    "colors": {
+      "primary_navy": "#0B192C",
+      "navy_surface": "#1E293B",
+      "navy_deep": "#070E1A",
+      "industrial_yellow": "#EAB308",
+      "industrial_yellow_hover": "#CA8A04",
+      "industrial_yellow_light": "#FEF9C3",
+      "safety_orange_accent": "#EA580C",
+      "safety_orange_hover": "#C2410C",
+      "light_slate_bg": "#F8FAFC",
+      "card_bg": "#FFFFFF",
+      "subtle_border": "#E2E8F0",
+      "dark_border": "#334155",
+      "text_charcoal": "#0F172A",
+      "text_muted": "#475569",
+      "text_subtle": "#94A3B8"
+    }
+  },
+  "typography": {
+    "font_family_heading": "Outfit, sans-serif",
+    "font_family_body": "IBM Plex Sans, -apple-system, BlinkMacSystemFont, sans-serif",
+    "font_family_mono": "JetBrains Mono, monospace",
+    "weights": {
+      "h1": "font-black tracking-tight",
+      "h2": "font-bold tracking-tight",
+      "h3": "font-bold tracking-normal",
+      "h4": "font-semibold",
+      "eyebrow": "font-mono font-bold tracking-[0.2em] text-xs uppercase text-amber-600"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl leading-[1.1]",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl leading-snug",
+      "h3": "text-xl sm:text-2xl leading-normal",
+      "h4": "text-lg sm:text-xl font-semibold",
+      "body": "text-base text-slate-600 leading-relaxed",
+      "body_sm": "text-sm text-slate-500",
+      "spec_label": "text-xs font-mono uppercase tracking-wider text-slate-400"
+    }
+  },
+  "navigation_and_header": {
+    "type": "Sticky Glassmorphic Industrial Topbar",
+    "classes": "sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 text-white shadow-lg",
+    "elements": [
+      {
+        "element": "Emergency / Quick Call Banner",
+        "desktop_only": true,
+        "content": "Pune & Maharashtra Industrial Zones: Chakan, Talegaon, Bhosari, Ranjangaon | Hotline: +91 98220 XXXXX"
+      },
+      {
+        "element": "Brand Logo",
+        "badge": "TEJ MHE",
+        "tagline": "MATERIAL HANDLING SOLUTIONS"
+      },
+      {
+        "element": "Main Links",
+        "items": ["Home", "Equipment on Rent", "Equipment for Sale", "About Us", "Contact Us"]
+      },
+      {
+        "element": "CTA Button",
+        "label": "Get a Quote",
+        "classes": "bg-yellow-500 hover:bg-yellow-400 text-slate-950 font-bold px-5 py-2.5 rounded-lg shadow-sm transition-all"
+      },
+      {
+        "element": "Mobile Hamburger",
+        "behavior": "Slide-out sheet with direct click-to-call, equipment quick-links and enquiry modal trigger"
+      }
+    ]
+  },
+  "floating_widgets": {
+    "whatsapp_button": {
+      "label": "Chat with MHE Specialist",
+      "position": "fixed bottom-6 right-6 z-50",
+      "bg": "bg-emerald-600 hover:bg-emerald-500 text-white shadow-xl rounded-full p-4 flex items-center gap-2",
+      "target": "https://wa.me/919822000000?text=Hello%20TEJ%20MHE,%20I%20have%20an%20equipment%20enquiry"
+    },
+    "quick_quote_pill": {
+      "position": "fixed bottom-6 left-6 z-40 hidden sm:flex",
+      "label": "Rental & Purchase Hotline",
+      "action": "tel:+919822000000"
+    }
+  },
+  "image_urls": {
+    "hero_warehouse_forklift": {
+      "url": "https://images.unsplash.com/photo-1714627798569-b3e36d409c4b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwxfHxmb3JrbGlmdCUyMHdhcmVob3VzZXxlbnwwfHx8fDE3OTc5MjI2NDB8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Heavy-duty electric forklift parked inside industrial warehouse logistics bay",
+      "category": "Hero / Banner",
+      "usage": "Main home page hero backdrop with dark navy linear gradient overlay (from-slate-950/90 via-slate-900/80 to-slate-950/50)"
+    },
+    "diesel_forklift_ace": {
+      "url": "https://images.pexels.com/photos/29491416/pexels-photo-29491416.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "10-ton diesel forklift for heavy industrial yard material handling in Pune",
+      "category": "Rental / Sales Equipment",
+      "usage": "Card for Diesel Forklift 2-10 Ton (Rental and Sale catalogues)"
+    },
+    "vna_forklift_narrow_aisle": {
+      "url": "https://images.unsplash.com/photo-1721937127582-ed331de95a04?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwzfHxmb3JrbGlmdCUyMHdhcmVob3VzZXxlbnwwfHx8fDE3OTc5MjI2NDB8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Very Narrow Aisle VNA forklift operating between high-bay warehouse pallet racks",
+      "category": "Rental / Sales Equipment",
+      "usage": "Card for VNA Forklift (Very Narrow Aisle High-Bay Specialist)"
+    },
+    "reach_truck_pallet_racks": {
+      "url": "https://images.unsplash.com/photo-1740914994657-f1cdffdc418e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwzfHxpbmR1c3RyaWFsJTIwd2FyZWhvdXNlJTIwd29ya2VyfGVufDB8fHx8MTc5NzkyMjY0N3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "Industrial electric reach truck lifting pallet to high storage racking",
+      "category": "Rental / Sales Equipment",
+      "usage": "Card for Reach Truck & Electric Stackers (1.2 Ton - 2.5 Ton)"
+    },
+    "electric_forklift_indoor": {
+      "url": "https://images.pexels.com/photos/14688876/pexels-photo-14688876.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Compact eco-friendly 3-wheel electric forklift with zero emissions for clean manufacturing",
+      "category": "Rental Equipment",
+      "usage": "Card for Electric Forklift 1-5 Ton (Rental Catalogue)"
+    },
+    "dock_forklift_loading": {
+      "url": "https://images.pexels.com/photos/11666903/pexels-photo-11666903.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Heavy duty forklift positioned at logistics loading dock bay",
+      "category": "Services Section",
+      "usage": "Equipment Rental service highlight card"
+    },
+    "fleet_warehouse_yard": {
+      "url": "https://images.unsplash.com/photo-1740733448722-82e16d3468bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHw0fHxmb3JrbGlmdCUyMHdhcmVob3VzZXxlbnwwfHx8fDE3OTc5MjI2NDB8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Multi-tier material handling fleet line in modern distribution logistics facility",
+      "category": "Services Section / About",
+      "usage": "Equipment Sales service highlight card and About Us fleet showcase"
+    },
+    "maintenance_engineer": {
+      "url": "https://images.unsplash.com/photo-1735494034625-86409b829b33?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwyfHxmb3JrbGlmdCUyMGZhY3Rvcnl8ZW58MHx8fHwxNzk3OTIyNjQ2fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Certified MHE technician inspecting hydraulic mast and battery systems",
+      "category": "Why Choose Us / Maintenance",
+      "usage": "24/7 Service Support and Preventive Maintenance callout card"
+    },
+    "warehouse_operator_portrait": {
+      "url": "https://images.pexels.com/photos/4484044/pexels-photo-4484044.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Warehouse supervisor managing logistics operations in Pune industrial corridor",
+      "category": "Customer Trust & Testimonials",
+      "usage": "About Us & Client Endorsement banner"
+    }
+  },
+  "site_structure_and_pages": {
+    "page_1_home": {
+      "route": "/",
+      "sections": [
+        {
+          "name": "Hero Section",
+          "headline": "Complete Material Handling Solutions for Your Business",
+          "subheadline": "Pune's premier MHE partner for short-term and long-term forklift rental, certified equipment sales, genuine spares, and round-the-clock maintenance across Chakan, Bhosari, Talegaon, and Ranjangaon industrial corridors.",
+          "dual_service_highlight_blocks": [
+            {
+              "badge": "FLEXIBLE HIRE",
+              "title": "EQUIPMENT ON RENT",
+              "desc": "Short & long-term rentals with trained operators, 100% uptime SLA, zero capital expenditure, and on-site maintenance across Pune.",
+              "cta": "Browse Rental Fleet",
+              "link": "/rentals",
+              "color": "border-l-4 border-amber-500 bg-slate-900/90 text-white"
+            },
+            {
+              "badge": "CERTIFIED MACHINERY",
+              "title": "EQUIPMENT FOR SALE",
+              "desc": "New & factory-refurbished forklifts, stackers, reach trucks, and heavy-duty battery systems with warranty and post-sale servicing.",
+              "cta": "View Sales Catalogue",
+              "link": "/sales",
+              "color": "border-l-4 border-blue-500 bg-slate-900/90 text-white"
+            }
+          ],
+          "trust_stats_strip": [
+            {"stat": "500+", "label": "MHE Fleet Deployed"},
+            {"stat": "99.2%", "label": "Fleet Uptime SLA"},
+            {"stat": "2-4 Hrs", "label": "Pune On-Site Support Response"},
+            {"stat": "15+ Yrs", "label": "Industrial Material Handling Experience"}
+          ]
+        },
+        {
+          "name": "Services Section",
+          "cards": [
+            {
+              "title": "Equipment Rental Services",
+              "description": "Daily, monthly, and yearly hire programs tailored for seasonal peaks and 24/7 manufacturing plants.",
+              "features": ["Operator included or bare hire", "Full preventive maintenance", "Instant replacement guarantee"]
+            },
+            {
+              "title": "Equipment Sales & Refurbishment",
+              "description": "Direct procurement of industry-proven material handling equipment with OEM compliance and warranty.",
+              "features": ["Certified load testing", "Battery warranty included", "Annual Maintenance Contracts (AMC)"]
+            }
+          ]
+        },
+        {
+          "name": "Featured Rental Equipment Grid",
+          "items": [
+            {"name": "Electric Forklift", "capacity": "1.5 – 5.0 Ton", "mast": "3000mm – 6000mm Triplex", "power": "AC Drive Electric / Li-ion Battery", "suitable": "Indoor Warehouses & Food/Pharma"},
+            {"name": "Diesel Forklift", "capacity": "2.0 – 10.0 Ton", "mast": "3300mm – 5500mm Duplex/Triplex", "power": "High-Torque Industrial Diesel", "suitable": "Heavy Yards, Construction & Steel Plants"},
+            {"name": "VNA Forklift (Very Narrow Aisle)", "capacity": "1.0 – 1.5 Ton", "mast": "Up to 14,000mm High Lift", "power": "48V/80V Heavy Cycle", "suitable": "High-Density Logistics Hubs & Cold Chains"},
+            {"name": "Electric Stacker", "capacity": "1.0 – 2.0 Ton", "mast": "1600mm – 4500mm", "power": "24V Industrial Battery", "suitable": "Shopfloor Pallet Racking & Assembly"},
+            {"name": "Reach Truck", "capacity": "1.4 – 2.5 Ton", "mast": "4500mm – 11,500mm", "power": "High-Performance Electric", "suitable": "FMCG Distribution & Narrow Racks"},
+            {"name": "Hand Pallet Truck (HPT)", "capacity": "2.5 – 3.5 Ton", "mast": "Standard 200mm Lift", "power": "Manual Hydraulic / Semi-Electric", "suitable": "Loading Docks & Intra-Plant Movement"}
+          ]
+        },
+        {
+          "name": "Featured Equipment for Sale Grid",
+          "items": [
+            {"name": "Heavy Duty Forklifts", "category": "Equipment", "specs": "Diesel / Electric / LPG 1.5T to 10T"},
+            {"name": "Industrial Stackers", "category": "Equipment", "specs": "Pedestrian & Stand-on Electric 1T-2T"},
+            {"name": "Hand Pallet Trucks", "category": "Manual MHE", "specs": "Nylon & PU Roller Models 2.5T-3.5T"},
+            {"name": "Solid & Pneumatic Forklift Tyres", "category": "Tyres", "specs": "Non-marking, Solid resilient & Pressed-on"},
+            {"name": "OEM Forklift Spare Parts", "category": "Spares", "specs": "Hydraulic pumps, filters, contactors, controllers"},
+            {"name": "Forklift Attachments & Accessories", "category": "Accessories", "specs": "Side shifters, paper roll clamps, bale clamps, fork extensions"},
+            {"name": "Other Forklift-Related Materials", "category": "Warehouse Supplies", "specs": "Traction batteries, smart chargers, safety beacons, safety harnesses"}
+          ]
+        },
+        {
+          "name": "Why Choose TEJ MHE",
+          "points": [
+            {"title": "Pune-Centric Rapid Support", "desc": "Depots stationed near Chakan and Bhosari ensure field technician arrival within 2-4 hours."},
+            {"title": "Strict Safety & CE Compliance", "desc": "Every machine undergoes a rigorous 48-point load test before dispatch to any industrial site."},
+            {"title": "Zero Hidden Costs", "desc": "Transparent hire agreements with lubricants, standard maintenance, and tire wear allowances factored in."},
+            {"title": "Trained & Verified Operators", "desc": "Option for certified, safety-trained forklift operators with valid heavy commercial licenses."}
+          ]
+        },
+        {
+          "name": "Industries We Serve",
+          "industries": [
+            {"title": "Warehousing & 3PL Logistics", "desc": "High-throughput reach trucks and electric forklifts maximizing pallet storage density."},
+            {"title": "Automotive & Manufacturing", "desc": "Precision stackers and heavy diesel forklifts handling die blocks, chassis, and sub-assemblies in Chakan & Talegaon hubs."},
+            {"title": "Distribution Centres & Retail Hubs", "desc": "Ergonomic pallet trucks and fast-charging electric trucks keeping fast-moving consumer supply chains continuous."},
+            {"title": "Construction & Infrastructure", "desc": "Rugged all-terrain diesel forklifts and mast trucks engineered for gravel yards and open job sites."},
+            {"title": "Pharmaceutical & Food Processing", "desc": "Zero-emission electric equipment with non-marking tires for hygiene-controlled cleanrooms."},
+            {"title": "Heavy Engineering Facilities", "desc": "Up to 10-ton diesel forklifts engineered for steel coils, cast iron billets, and fabrication works."}
+          ]
+        },
+        {
+          "name": "High-Impact Industrial CTA",
+          "headline": "Need Equipment on Rent or Looking to Upgrade Your Fleet?",
+          "desc": "Speak directly with our Material Handling Engineers. Same-day site survey and tailored quote for Pune & Western India businesses."
+        }
+      ]
+    },
+    "page_2_about": {
+      "route": "/about",
+      "sections": [
+        "Company Profile: Serving Maharashtra's Industrial Belt since 2011",
+        "Mission, Vision & Safety Pledge",
+        "Technical Infrastructure: 15,000 sq.ft Workshop & Testing Bay in Pune",
+        "Quality Assurance: 48-Point Comprehensive MHE Inspection Protocol",
+        "Leadership & Dedicated Service Fleet Team",
+        "Direct Contact for Fleet Audits"
+      ]
+    },
+    "page_3_rentals": {
+      "route": "/rentals",
+      "features": [
+        "Live Equipment Search by Keyword",
+        "Category Filters: All, Electric Forklifts, Diesel Forklifts, VNA, Reach Trucks, Stackers, Hand Pallet Trucks",
+        "Capacity Filter (1T to 10T)",
+        "Equipment Cards with key specs: Capacity, Max Lift Height, Turning Radius, Mast Type, Battery/Engine Type",
+        "Interactive 'Enquire for Rental' modal pre-populating chosen equipment name",
+        "Integrated Rental Enquiry Form: Full Name, Company, Phone, Email, Equipment Needed, Required Capacity, Rental Duration (Daily/Weekly/Monthly/1 Year+), Delivery Location in Pune/MH, Operator Needed (Yes/No), Custom Requirements"
+      ]
+    },
+    "page_4_sales": {
+      "route": "/sales",
+      "features": [
+        "Category Filters: All, New Forklifts, Refurbished Forklifts, Stackers & Pallet Trucks, Solid Tyres, OEM Spare Parts, Attachments & Accessories",
+        "Equipment Spec Comparison Drawer",
+        "Product Cards with clear condition badge (New / Certified Refurbished / Genuine OEM Spares)",
+        "Instant Quotation Modal triggered via 'Enquire for Price'",
+        "Sales Quotation Form: Contact Person, Company Name, Mobile Number, Email, Target Machine/Part, Quantity, Purchase Timeline (Immediate, 1-3 Months, Budgeting), Financing/Leasing Needed (Yes/No), Detailed Specs"
+      ]
+    },
+    "page_5_contact": {
+      "route": "/contact",
+      "sections": [
+        "Interactive Contact Form with realtime validation (FastAPI backend ready)",
+        "Corporate Office & Yard Address: MIDC Chakan / Bhosari Industrial Area, Pune, Maharashtra 410501",
+        "Direct Contact Hub: Rental Desk (+91 98220 XXXXX), Sales Desk (+91 98221 XXXXX), Spares & Service (+91 98222 XXXXX)",
+        "Official Emails: rentals@tejmhe.com, sales@tejmhe.com, support@tejmhe.com",
+        "Interactive Google Map embed for Pune Industrial Hub",
+        "Working Hours: Mon - Sat: 8:30 AM – 7:30 PM (Emergency Fleet Breakdown: 24x7)"
+      ]
+    }
+  },
+  "interactive_components_and_modals": {
+    "rental_enquiry_modal": "Opens with one click from any rental card, automatically sets the selected equipment and capacity, allows instant form submission with toast confirmation and WhatsApp fallback.",
+    "sales_quote_modal": "Opens with one click from sales catalogue cards, automatically binds machine model, requests purchase volume and delivery location.",
+    "catalogue_filter_bar": "Sticky pills with quick counts of machines currently available in Pune inventory.",
+    "equipment_spec_sheet_dialog": "Detailed technical spec sheet popup (Max lift height, free lift, turning radius, wheel base, battery Ah, fork dimensions)."
+  },
+  "instructions_to_main_agent": [
+    "1. Use .js and .jsx files for all components in /app/frontend/src (not .tsx).",
+    "2. All pages (Home, Rentals, Sales, About, Contact) must be wired up with React Router v7 (`react-router-dom`).",
+    "3. Set up active nav link states, mobile drawer menu, and sticky navbar with background opacity bg-slate-900/95 (NEVER completely transparent).",
+    "4. Implement mock backend integration with fallback if backend API is not reachable: all forms (Rental Enquiry, Sales Quotation, Contact) should attempt POST to `/api/enquiries/` or `/api/contact/`, and on error or success show high-quality Sonner toast feedback and offer a one-click 'Send via WhatsApp' button.",
+    "5. Use the curated image URLs provided in `image_urls` for hero, cards, and banners. Do not use placekitten, placeholder.com or generic broken links.",
+    "6. Every card must have explicit `data-testid` attributes following kebab-case, e.g. `data-testid='rental-card-electric-forklift'`, `data-testid='enquire-rental-button'`, `data-testid='rental-enquiry-form-submit'`. Provide `data-testid` on all buttons, filter tabs, inputs, and links.",
+    "7. Implement responsive layouts: 1 column on mobile, 2 columns on tablet, 3 columns on desktop for equipment grids. Never clip cards.",
+    "8. Floating WhatsApp button must be visible on every page at bottom-right (`data-testid='floating-whatsapp-button'`) with click-to-chat action.",
+    "9. Add click-to-call (`tel:`) and click-to-email (`mailto:`) links in the topbar, footer, and contact page for high-conversion phone enquiries.",
+    "10. Make sure the 'Get a Quote' button in the navbar triggers a high-conversion quick enquiry dialog with options for Rental or Purchase."
+  ],
+  "accessibility_and_contrast": {
+    "wcag_level": "WCAG AA compliant (APCA verified)",
+    "rules": [
+      "Text over dark navy backgrounds must be at least #F8FAFC or #E2E8F0 (contrast > 12:1).",
+      "Yellow buttons (#EAB308 or #FACC15) MUST have dark charcoal or slate-950 text (#0F172A) with font-bold for 9.8:1 contrast. Never white text on yellow.",
+      "Input borders must be #CBD5E1 in resting state and #EAB308 with ring-2 in focus state.",
+      "Interactive icons must include aria-label and descriptive screen-reader text."
+    ]
+  }
+}
