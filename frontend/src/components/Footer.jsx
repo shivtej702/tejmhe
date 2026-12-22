@@ -146,7 +146,10 @@ export default function Footer() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-6 text-center text-xs sm:flex-row sm:px-6 sm:text-left lg:px-8">
           <p data-testid="footer-copyright">
             © {new Date().getFullYear()} <span className="text-white">TEJ MHE</span> — {SITE.legalName}. All
-            rights reserved.
+            rights reserved. <span className="mx-1.5 text-slate-600">•</span>{" "}
+            <span className="font-mono text-[11px] text-slate-300" data-testid="footer-gstin">
+              GSTIN: {SITE.gstin}
+            </span>
           </p>
           <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-slate-600">
             Material Handling Equipment • Rental • Sales • Services

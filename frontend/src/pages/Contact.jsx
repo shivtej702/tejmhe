@@ -45,6 +45,9 @@ export default function Contact() {
                 <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-slate-500">
                   {SITE.legalName}
                 </p>
+                <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.18em] text-slate-600" data-testid="contact-gstin">
+                  GSTIN: <span className="font-semibold text-navy">{SITE.gstin}</span>
+                </p>
 
                 <ul className="mt-7 space-y-5 text-sm">
                   <li className="flex gap-4">

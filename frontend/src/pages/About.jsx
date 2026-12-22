@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Phone, Mail, MapPin, User, MessageCircle, ArrowUpRight } from "lucide-react";
+import { ArrowRight, Phone, Mail, MapPin, User, FileText, MessageCircle, ArrowUpRight } from "lucide-react";
 import Seo from "../components/Seo";
 import Reveal from "../components/Reveal";
 import SectionHeading from "../components/SectionHeading";
@@ -278,6 +278,15 @@ export default function About() {
                   >
                     Open in Google Maps <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </a>
+                </span>
+              </li>
+              <li className="flex gap-4">
+                <FileText className="mt-1 h-5 w-5 shrink-0 text-brand-yellow" aria-hidden="true" />
+                <span>
+                  <span className="block font-mono text-[10px] uppercase tracking-[0.2em] text-slate-500">GSTIN</span>
+                  <span className="mt-1 block font-mono text-base font-bold tracking-wider text-white" data-testid="about-gstin">
+                    {SITE.gstin}
+                  </span>
                 </span>
               </li>
             </ul>

@@ -1,6 +1,7 @@
 export const SITE = {
   brand: "TEJ MHE",
   legalName: "TEJ SALES AND SERVICES",
+  gstin: "27AQFPD9997C1ZI",
   tagline: "Material Handling Equipment — Rental, Sales & Services",
   contactPerson: "Santosh Disle",
   phonePrimary: "+91 9175425585",
