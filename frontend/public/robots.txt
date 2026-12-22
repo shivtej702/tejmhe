@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tejmhe-equipment--206yili6.preview.emergentagent.com/sitemap.xml
+Sitemap: https://tejmhe.com/sitemap.xml

@@ -15,7 +15,7 @@ export const SITE = {
   addressShort: "Pimple Gurav, Pune – 411061, Maharashtra",
   mapQuery:
     "Shivganesh Building, Line No 3, Netaji Nagar, Pimple Gurav, Datta Mandir Road, Pune 411061 Maharashtra",
-  siteUrl: "https://tejmhe-equipment--206yili6.preview.emergentagent.com",
+  siteUrl: "https://tejmhe.com",
   logoUrl:
     "https://customer-assets-wrfwihn1.emergentagent.net/job_tejmhe-equipment--206yili6/artifacts/67c28c720f5514f4_Symbol%202.0.png",
 };
